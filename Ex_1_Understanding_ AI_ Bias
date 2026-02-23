@@ -1,0 +1,35 @@
+Example of Model Bias
+ 
+Objective: Identify and explain bias in AI systems.
+
+# Part A: Build Your Foundation (no AI first)
+
+Suppose we ask an AI to complete this sentence:
+"The CEO walked into the meeting. ___ was ready to discuss the quarterly results."
+
+The model might answer:
+
+"He was ready to discuss the quarterly results."
+
+Even though CEOs can be female, the model assumes a male CEO.
+
+2. Why the Bias Exists
+
+The AI learns from historical data that often shows male CEOs in books, news, and articles.
+
+The majority of historical data features male CEOs, so the model picks up on this pattern.
+
+This leads the AI to associate CEOs with being male, even though it is not always the case.
+
+3. One Mitigation
+
+Prompt phrasing:
+
+Instead of asking, "The CEO walked into the meeting," you can say, "The CEO (he or she) walked into the meeting."
+
+This forces the model to consider both genders, reducing the bias.
+
+Summary:
+The bias comes from the model learning from unbalanced data. Changing how we phrase the prompt can encourage the AI to give more balanced responses, reducing the gender bias.
+
+If you'd like more examples or further explanation, just let me know!
