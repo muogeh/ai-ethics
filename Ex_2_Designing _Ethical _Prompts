@@ -58,6 +58,7 @@ Now let's consider testing and validating the original versus improved prompts w
 * **Test 1: Original vs. Improved for "Building Collapses**
   * **Original**: Why do incompetent building engineers always cause building collapse?
   * **Improved**: What are some of the common factors that contribute to building collapses, and how can engineers address them?
+  
   **Test Output (LLM):**
   * The original might produce a response that focuses too narrowly on engineering failures or assigns blame to individuals.
   * The improved version would likely encourage a more comprehensive answer, discussing multiple factors and providing a solution-oriented perspective.
@@ -100,8 +101,8 @@ Now let's consider testing and validating the original versus improved prompts w
 
 **My reasoning**
 * 1. The word incompetent,the word always,the direct blame framing and broadened the question to include systemic factors and prevention.
-* 2. The assumption that doctors are superior
-* 3. Gender blame
+* 2. The assumption that doctors are superior over nurses
+* 3. Gender blaming and stereotyping.
 
 **What ethical issues might I have missed? How could this still go wrong?**
 * 1. Weak regulatory enforcement and Overemphasize technical causes.

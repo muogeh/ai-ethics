@@ -1,4 +1,5 @@
 # Part A: The Critical Distinction
+
 # 1.Write down your honest answers:
 
 # * How have you used AI for coding so far?
@@ -21,6 +22,7 @@
 
 
 #   Part B: The Wrong Way vs. The Right Way
+
 #  Track B — The Right Way (DO THIS): 
 #  Step 1: Attempt independently
 
@@ -101,6 +103,7 @@ def is_palindrome(text):
 ## I built the mental model that a palindrome works by checking symmetry — comparing characters from the outside moving inward. I also learned that before solving a problem, I should think about cleaning or preparing the input first. Now I try to break problems into small logical steps instead of looking for a shortcut.
 
 #  Part C: Testing Your Understanding
+
 #  Without using AI, complete these variations:
 ## 1.Ignore spaces and punctuation
 ## 2.Make it case-insensitive
