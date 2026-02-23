@@ -1,0 +1,54 @@
+## Goal: Practice the "right way" to use AI for learning on a technical topic (wireless routing protocols) — attempt first, then use AI to probe and deepen.
+
+# 1: Phase 1: Build Foundation (you first)
+
+## Wireless Routing Protocol Scenario: Small Office Mesh Network
+## Objective:To design a small wireless network connecting several offices and meeting rooms without relying on a wired backbone, allowing devices to communicate efficiently.
+
+Network Devices (6 devices)
+
+Router A – Main Office Router (Internet Gateway)
+Justification: This router connects the office network to the Internet and serves as the primary gateway for all other devices. Placing it centrally ensures minimal hops for traffic leaving the mesh.
+
+Router B – Meeting Room 1
+Justification: Provides stable wireless coverage for devices used during meetings and collaboration. Positioned close to other routers for strong mesh links.
+
+Router C – Meeting Room 2
+Justification: Extends wireless coverage to a second meeting area, maintaining redundancy in routing paths.
+
+Router D – Reception Area
+Justification: Ensures visitors and reception staff have Internet access and adds an alternative path to the main router if another router fails.
+
+Router E – Break Room
+Justification: Provides coverage for high-traffic, casual areas. Its placement ensures continuous mesh connectivity with Router D and Router C.
+
+Laptop/IoT Devices
+Justification: Connect wirelessly to the nearest router, demonstrating real-world end-device integration with the mesh.
+
+
+Routing Protocol Choice
+Chosen Protocol: OLSR (Optimized Link State Routing)
+Justification: OLSR is proactive, maintaining updated routing tables at all times.
+
+
+## Configuration Steps
+
+Assign IP addresses to all routers (either static or via DHCP) to ensure proper routing.
+
+Enable wireless mesh mode on all routers to allow direct communication between neighboring routers.
+
+Install and configure OLSR:
+
+Enable neighbor detection.
+
+Configure periodic routing updates.
+
+Connect end devices to the nearest router for Internet and internal network access.
+
+Test connectivity:
+
+Ping between routers to verify mesh links.
+
+Verify Internet access through Router A.
+
+# Phase 2: Strategic AI Use
