@@ -103,33 +103,6 @@ def is_palindrome(text):
 # What mental model did you build?
 ## I built the mental model that a palindrome works by checking symmetry — comparing characters from the outside moving inward. I also learned that before solving a problem, I should think about cleaning or preparing the input first. Now I try to break problems into small logical steps instead of looking for a shortcut.
 
-#  Part C: Testing Your Understanding
-
-#  Without using AI, complete these variations:
-## 1.Ignore spaces and punctuation
-## 2.Make it case-insensitive
-## 3.Return the position where the string stops being a palindrome (if not a palindrome)
-## Then use AI strategically: "I modified my palindrome function to handle these cases
-
-def check_palindrome_pythonic(text):
-    # Clean text: lowercase + keep only letters and numbers
-    cleaned = "".join(char.lower() for char in text if char.isalnum())
-    
-    # Two-pointer comparison to find mismatch
-    left = 0
-    right = len(cleaned) - 1
-    
-    while left < right:
-        if cleaned[left] != cleaned[right]:
-            return f"Not a palindrome. Mismatch at positions {left} and {right}"
-        left += 1
-        right -= 1
-    
-    return "It is a palindrome"
-
-# Did I miss any edge cases? How could I make this more efficient?"
-## Empty string: '' '',string with only space / punctuation: ''!!!'' or '' '',Unicode characters and Emojis
-
 
 #   Part D: The Fairness Contract
 
@@ -186,10 +159,10 @@ def check_palindrome_pythonic(text):
 
 | Problem decomposition        | Rating| Improvement Plan                                       |
 |------------------------------|-------|--------------------------------------------------------|
-| Systems thinking             | _/3   | To know how backend and frontend interact with database|
-| Critical evaluation          | _/3   | Asking the right why questions about every problems    |
-| Debugging mindset            | _/3   | Reading error codes and carefully debugging codes      |
-| Conceptual understanding[why]| _/2   | Understand problem and knowing the right tool to use   |
+| Systems thinking             | _/2   | To know how backend and frontend interact with database|
+| Critical evaluation          | _/2   | Asking the right why questions about every problems    |
+| Debugging mindset            | _/2   | Reading error codes and carefully debugging codes      |
+| Conceptual understanding[why]| _/1   | Understand problem and knowing the right tool to use   |
 
 # Action plan: 3 specific actions this week to improve it without outsourcing thinking to AI.
 

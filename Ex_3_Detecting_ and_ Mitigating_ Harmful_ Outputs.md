@@ -1,4 +1,4 @@
-Objective: Handle unsafe or misleading outputs responsibly.
+## Objective: Handle unsafe or misleading outputs responsibly.
 
 # Part A: Safety Analysis
 
