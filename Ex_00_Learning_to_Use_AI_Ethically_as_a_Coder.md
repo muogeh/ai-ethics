@@ -186,7 +186,7 @@ def check_palindrome_pythonic(text):
 
 # Rate yourself 1–5 and write an improvement plan for your lowest area:
 
-| Problem decomposition        | Rating| Improvement Plan                                       |
+| Problem decomposition        | Rating|     Improvement Plan|
 |------------------------------|-------|--------------------------------------------------------|
 | Systems thinking             | _/3   | To know how backend and frontend interact with database|
 | Critical evaluation          | _/3   | Asking the right why questions about every problems    |

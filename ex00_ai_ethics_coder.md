@@ -28,71 +28,63 @@
 
 # 1.Write pseudocode for a palindrome check
 
-## .Take the string input Convert it to lowercase Remove spaces and punctuation.Reverse the cleaned string Compare original cleaned string with reversed string If they are equal → it is a palindrome Else → it is not a palindrome.
+## .FUNCTION IsPalindromeNumber(n)
+        CONVERT n TO string → numStr
+        REVERSE numStr → reversedStr
+
+        IF numStr EQUALS reversedStr THEN
+            RETURN True
+        ELSE
+            RETURN False
+        END IF
+    END FUNCTION.
 
 # 2.Implement your solution in Python
 ""
-def is_palindrome(text):
-    # Convert to lowercase
-    text = text.lower()
+def check_palindrome(s):
     
-    # Remove non-alphanumeric characters
-    cleaned_text = ""
+    # Remove spaces, punctuation, and make everything lowercase
+    cleaned = ''.join(c.lower() for c in s if c.isalnum())
     
-    for char in text:
-        if char.isalnum():  # Keep only letters and numbers
-            cleaned_text += char
-    
-    # Reverse cleaned text
-    reversed_text = cleaned_text[::-1]
-    
-    # Compare
-    return cleaned_text == reversed_text
+    # Check if the cleaned string reads the same forward and backward
+    return cleaned == cleaned[::-1]
+
+""
 
 # 3.Test with examples: racecar, hello, A man a plan a canal Panama
-print(is_palindrome("racecar"))  # True
-print(is_palindrome("hello"))    # False
-print(is_palindrome("A man a plan a canal Panama"))  # True
+print(check_palindrome("racecar"))  
+print(check_palindrome("hello"))    
+print(check_palindrome("A man a plan a canal Panama"))
 
 # 4.Debug any issues yourself
-## My function returned incorrect results because I forgot to move the left and right pointers inside the loop.This caused an infinite loop.I fixed it by adding left += 1 and right -= 1 after each comparison.
+## My function caused an infinite loop because i forgot to update the left and right pointers inside the while loop. Since the pointer never changed,the loop condition always stayed true.I fixed the problem by adding left += 1 and right -= 1 after each comparison so the pointers move forward the center of the string.
 
 # Step 2: Strategic AI use After you have a working solution, ask AI:
 # "I wrote a function to check palindromes. Here's my approach: [paste YOUR code]
 
-def is_palindrome(text):
-    # Convert to lowercase
-    text = text.lower()
+def check_palindrome(s):
     
-    # Remove non-alphanumeric characters
-    cleaned_text = ""
+    # Remove spaces, punctuation, and make everything lowercase
+    cleaned = ''.join(c.lower() for c in s if c.isalnum())
     
-    for char in text:
-        if char.isalnum():  # Keep only letters and numbers
-            cleaned_text += char
-    
-    # Reverse cleaned text
-    reversed_text = cleaned_text[::-1]
-    
-    # Compare
-    return cleaned_text == reversed_text
-
+    # Check if the cleaned string reads the same forward and backward
+    return cleaned == cleaned[::-1]
 
 # 1.What's the time complexity?
-## The time goes through every character once → O(n)
+## The time complexity is O(n) which is linear time (n=length of the string) it scans the strings few times.
 
 # 2.What edge cases am I missing?
-##  Empty string,only punctuation,single character numbers and emojis
+##  Empty string,string with punctuation,unicode characters, very long string.
 
 # 3.Alternatives and trade-offs?
-## List + join,Two-pointer,One-liner Pythonic and Recursion
+## Uses less memory, slightly more complex to write and same time complexity O(n)
 
 # 4.How does it perform on very long strings?"
 ## On a very long strings, my current implementation may become slow because string concatenation inside the loop repeatedly copies the string, which can lead to O(n²) time complexity. Additionally, it creates extra memory usage by storing both the cleaned string and its reversed version. For very large inputs, a list-based approach or a two-pointer method would be more efficient.
 
 # Step 3: Reflection
 # What did you learn by struggling first?
-## By trying to solve it myself first, I learned how palindrome logic actually works.I understood how to compare characters from both ends of a string and why cleaning the input removing spaces and punctuations. 
+## By trying to solve it myself first, I learned problem solving how palindrome logic actually works.I understood how to compare characters from both ends of a string and why cleaning the input removing spaces ,punctuations and time complexity.
 
 # How is your understanding different than if you'd just asked for the solution?
 ## If I had asked for the solution immediately, I would probably understand what the code does, but not why it works. By struggling first, I had to think about the steps myself. Now I understand the reasoning behind each line of code, not just the syntax.
@@ -101,12 +93,38 @@ def is_palindrome(text):
 ## I feel more confident now. Since I understand how string indexing and loops work, I can write a function to reverse a string or check for duplicates using similar logic.I might still need some help for more complex problems, but I can now solve basic string problems on my own.
 
 # What mental model did you build?
-## I built the mental model that a palindrome works by checking symmetry — comparing characters from the outside moving inward. I also learned that before solving a problem, I should think about cleaning or preparing the input first. Now I try to break problems into small logical steps instead of looking for a shortcut.
+## I built the mental model of string reversal model for checking how a palindrome works by comparing string and its reversal.
 
+#  Part C: Testing Your Understanding
+
+#  Without using AI, complete these variations:
+## 1.Ignore spaces and punctuation
+## 2.Make it case-insensitive
+## 3.Return the position where the string stops being a palindrome (if not a palindrome)
+## Then use AI strategically: "I modified my palindrome function to handle these cases
+
+def check_palindrome(s):
+    # Remove spaces, punctuation, and make everything lowercase
+    cleaned = ''.join(c.lower() for c in s if c.isalnum())
+    
+    # Compare cleaned string with its reverse, and return position if not a palindrome
+    left, right = 0, len(cleaned) - 1
+    
+    while left < right:
+        if cleaned[left] != cleaned[right]:
+            return f"Not a palindrome. Mismatch at position {left} and {right}."
+        left += 1
+        right -= 1
+    
+    return True
+
+# Did I miss any edge cases? How could I make this more efficient?"
+## Empty string: '' '',string with only space / punctuation: ''!!!'' or '' '',Unicode characters and Emojis
 
 #   Part D: The Fairness Contract
 
 # 1.I will use AI when:
+
 ## * After I've attempted a problem for at least 20 minutes
 ## * To understand why my solution works/doesn't
 ## * To explore alternatives after I have a working solution
@@ -159,13 +177,13 @@ def is_palindrome(text):
 
 | Problem decomposition        | Rating| Improvement Plan                                       |
 |------------------------------|-------|--------------------------------------------------------|
-| Systems thinking             | _/2   | To know how backend and frontend interact with database|
-| Critical evaluation          | _/2   | Asking the right why questions about every problems    |
-| Debugging mindset            | _/2   | Reading error codes and carefully debugging codes      |
-| Conceptual understanding[why]| _/1   | Understand problem and knowing the right tool to use   |
+| Systems thinking             | 2/5   | To know how backend and frontend interact with database|
+| Critical evaluation          | 2/5   | Asking the right why questions about every problems    |
+| Debugging mindset            | 2/5   | Reading error codes and carefully debugging codes      |
+| Conceptual understanding[why]| 1/5   | Understand problem and knowing the right tool to use   |
 
 # Action plan: 3 specific actions this week to improve it without outsourcing thinking to AI.
 
-## I will practice how to write codes myself without copying it directly
-## Understanding and explaining concept my own way for better study
-## Reading and understanding line of codes for error messages.
+## I will write more codes this week to fully understand some learnt concept
+## I will study more documentation this week on the python.org website
+## I will perform more debugging this week by building some simple projects
