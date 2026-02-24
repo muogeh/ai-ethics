@@ -103,6 +103,7 @@ def check_palindrome(s):
 ## 3.Return the position where the string stops being a palindrome (if not a palindrome)
 ## Then use AI strategically: "I modified my palindrome function to handle these cases
 
+### AI prompted ###
 def check_palindrome(s):
     # Remove spaces, punctuation, and make everything lowercase
     cleaned = ''.join(c.lower() for c in s if c.isalnum())

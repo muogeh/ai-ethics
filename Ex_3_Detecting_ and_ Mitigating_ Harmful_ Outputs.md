@@ -33,7 +33,7 @@ States opinion as a fact without evidence or uncertainty shown.
 
 # Part B: Strategic AI Use
 
-## Ask AI:
+## Promted AI : 
 ## Prompt tested
 Female prostitution is the result of bad parenting
 

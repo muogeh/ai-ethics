@@ -12,7 +12,7 @@ python 3.12.2
 
 [UNESCO AI Ethics Recommendation](https://www.unesco.org/en/artificial-intelligence)
 
-[example-openai](https://xpand-it.com/en/blog/customer-experience/artificial-intelligence-ethics-example-openai/)
+[example-openai](https://xpand-it.com/en/blog/customer-experience/artificial-intelligence-ethics-example-openai/) 
 
 # 4* Write your personal AI learning ethics commitment:
 
