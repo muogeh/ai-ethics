@@ -1,4 +1,12 @@
+# 2* Verify Python installation (optional):
 
+# solution
+1.  python3 -m venv env
+* activating the venv
+2. source env/bin/activate
+
+# output
+python 3.12.2
 
 # 3* Add links to any ethical guidelines or resources you plan to reference.
 
